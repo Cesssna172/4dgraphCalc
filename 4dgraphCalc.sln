@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "4dgraphCalc", "src\4dgraphCalc.vcxproj", "{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Debug|x64.ActiveCfg = Debug|x64
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Debug|x64.Build.0 = Debug|x64
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Debug|x86.ActiveCfg = Debug|Win32
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Debug|x86.Build.0 = Debug|Win32
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Release|x64.ActiveCfg = Release|x64
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Release|x64.Build.0 = Release|x64
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Release|x86.ActiveCfg = Release|Win32
+		{C9E565EA-4EE1-44BF-8677-D937E1C8DC1B}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {748E827F-3936-43A6-BC8D-6714477FE793}
+	EndGlobalSection
+EndGlobal
